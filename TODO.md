@@ -1,1 +1,1 @@
-* Maze could use a single boolean to represent two passages in neighboring cells
+nothing at the moment
