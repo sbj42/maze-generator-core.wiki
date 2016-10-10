@@ -1,1 +1,1 @@
-nothing at the moment
+* add `dirs.advance(x, y)`, might be able to make that faster than `[x + dx(dir), y + dy(dir)]`
